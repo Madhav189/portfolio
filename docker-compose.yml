@@ -1,0 +1,9 @@
+
+
+services:
+  portfolio:
+    build: .
+    container_name: my-resume-portfolio
+    ports:
+      - "80:80"
+    restart: always
